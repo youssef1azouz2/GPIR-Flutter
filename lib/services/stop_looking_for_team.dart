@@ -5,7 +5,7 @@ import 'auth_service.dart';
 class StopLookingForTeamService {
 
   static const String url =
-      'https://graduationbackend-production-ec83.up.railway.app/api/students/stop-looking-for-team';
+      'https://graduation-project-backend-production-f2b2.up.railway.app/api/students/stop-looking-for-team';
 
   static Future<void> stopLooking() async {
 

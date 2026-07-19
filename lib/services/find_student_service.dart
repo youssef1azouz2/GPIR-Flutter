@@ -5,7 +5,7 @@ import 'auth_service.dart';
 
 class FindStudentService {
   static const String baseUrl =
-      'https://graduationbackend-production-ec83.up.railway.app/api/students/available';
+      'https://graduation-project-backend-production-f2b2.up.railway.app/api/students/available';
 
   static Future<List<FindStudentModel>> getStudents() async {
     final token = AuthService.token;

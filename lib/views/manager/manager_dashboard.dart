@@ -156,9 +156,9 @@ class _ManagerDashboardViewState extends State<ManagerDashboardView> {
                 Column(
                   children: [
                     _buttons(
-                      title: "Manage Staff",
+                      title: "Manage Doctors",
                       onTap: () {
-                        context.push('/manageStaff');
+                        context.push('/manageDoctor');
                       },
                     ),
                     SizedBox(height: 10,),

@@ -6,7 +6,7 @@ import 'auth_service.dart';
 
 class DoctorAddIdeaService {
   static const String baseUrl =
-      "https://graduationbackend-production-ec83.up.railway.app";
+      "https://graduation-project-backend-production-f2b2.up.railway.app";
 
   static Future<Map<String, dynamic>> checkSimilarity({
     required String title,

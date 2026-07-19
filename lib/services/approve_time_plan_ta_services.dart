@@ -3,7 +3,7 @@ import 'package:http/http.dart' as http;
 import 'auth_service.dart';
 
 class ApproveTimePlanService {
-  static const String baseUrl = 'https://graduationbackend-production-ec83.up.railway.app/api/timeplans/approve-ta/';
+  static const String baseUrl = 'https://graduation-project-backend-production-f2b2.up.railway.app/api/timeplans/approve-ta/';
 
   static Future<void> approvePlanByTA(String planId) async {
     final response = await http.put(

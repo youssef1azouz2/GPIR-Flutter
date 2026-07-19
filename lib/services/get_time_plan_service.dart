@@ -4,7 +4,7 @@ import '../views/model/add_time_plan.dart';
 import 'auth_service.dart';
 
 class GetTimePlanService {
-  static const String baseUrl = 'https://graduationbackend-production-ec83.up.railway.app/api/timeplans/project/';
+  static const String baseUrl = 'https://graduation-project-backend-production-f2b2.up.railway.app/api/timeplans/project/';
 
   static Future<TimePlanModel?> getTimePlan(String projectId) async {
     final response = await http.get(

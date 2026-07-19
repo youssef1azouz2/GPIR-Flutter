@@ -420,6 +420,10 @@ final GoRouter appRouter = GoRouter(
           path: '/managerProfile',
           builder: (context, state) => const ManagerProfileView(),
         ),
+        GoRoute(
+          path: '/manageDoctor',
+          builder: (context, state) => const ManageDoctorView(),
+        ),
       ],
     ),
     ShellRoute(

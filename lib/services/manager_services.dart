@@ -6,7 +6,7 @@ import '../views/model/ta_with_projects_model.dart';
 
 class ManagerService {
   static const String baseUrl =
-      "https://graduationbackend-production-ec83.up.railway.app";
+      "https://graduation-project-backend-production-f2b2.up.railway.app";
 
   static Future<List<DoctorWithProjectsModel>>
   getDoctorsWithProjects() async {

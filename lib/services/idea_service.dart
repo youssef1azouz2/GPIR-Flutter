@@ -8,7 +8,7 @@ import '../views/model/project_idea.dart';
 
 class IdeaServices {
   final String baseUrl =
-      "https://graduationbackend-production-ec83.up.railway.app";
+      "https://graduation-project-backend-production-f2b2.up.railway.app";
 
   Future<dynamic> checkSimilarity(
     ProjectIdea idea,

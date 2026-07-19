@@ -6,7 +6,7 @@ import 'auth_service.dart';
 
 class LibraryProjectService {
   static const String baseUrl =
-      "https://graduationbackend-production-ec83.up.railway.app";
+      "https://graduation-project-backend-production-f2b2.up.railway.app";
 
   static Future<void> addOldProject({
     required String projectCode,
@@ -31,15 +31,17 @@ class LibraryProjectService {
         "project_code": projectCode,
         "title": title,
         "description": description,
-        "Specialization": specialization.join(', '),
-        "Tools": tools.join(', '),
-        "Doctor": doctor,
-        "TA": ta,
-        "Year": year.toString(),
-        "FutureWork": futureWork,
+        "specialization": specialization,
+        "tools": tools,
+        "doctor": doctor,
+        "ta": ta,
+        "year": year.toString(),
+        "futureWork": futureWork,
       }),
     );
-
+    print("projectCode = $projectCode");
+    print("title = $title");
+    print("year = $year");
     print(
       "ADD OLD PROJECT STATUS: "
       "${response.statusCode}",

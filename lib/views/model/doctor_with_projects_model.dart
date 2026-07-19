@@ -18,7 +18,7 @@ class DoctorWithProjectsModel {
       id: json['_id'],
       name: json['name'],
       email: json['email'],
-      projectsCount: json['projectsCount'],
+      projectsCount: (json['projectsCount'] as num?)?.toInt() ?? 0,
     );
   }
 }

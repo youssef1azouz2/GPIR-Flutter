@@ -21,6 +21,7 @@ class _AddNewProjectViewState extends State<LibAddNewProjectView> {
   final taController = TextEditingController();
   final futureWorkController = TextEditingController();
   final toolsController = TextEditingController();
+  final codeController = TextEditingController();
 
   @override
   Widget build(BuildContext context) {
@@ -74,6 +75,8 @@ class _AddNewProjectViewState extends State<LibAddNewProjectView> {
                 label: "Doctor",
                 controller: drController,
               ),
+
+
               const SizedBox(height: 12),
               _input(
                 label: "Teacher Assistant",

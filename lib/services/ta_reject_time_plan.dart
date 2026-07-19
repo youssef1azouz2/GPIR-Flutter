@@ -10,7 +10,7 @@ class RejectTaTimePlanService {
   }) async {
     final response = await http.put(
       Uri.parse(
-        'https://graduationbackend-production-ec83.up.railway.app/api/timeplans/reject-ta/$planId',
+        'https://graduation-project-backend-production-f2b2.up.railway.app/api/timeplans/reject-ta/$planId',
       ),
       headers: {
         'Content-Type': 'application/json',

@@ -112,7 +112,7 @@ class _ChattingViewState extends State<ChattingView> {
 
   @override
   Widget build(BuildContext context) {
-    const String baseUrl = "https://graduationbackend-production-ec83.up.railway.app";
+    const String baseUrl = "https://graduation-project-backend-production-f2b2.up.railway.app";
 
     return Scaffold(
       backgroundColor: const Color(0xFF0D0F1A),

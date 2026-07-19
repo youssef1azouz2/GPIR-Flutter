@@ -5,7 +5,7 @@ import 'auth_service.dart';
 
 class GetInvitationsService {
   static const String url =
-      'https://graduationbackend-production-ec83.up.railway.app/api/students/invitations';
+      'https://graduation-project-backend-production-f2b2.up.railway.app/api/students/invitations';
 
   static Future<List<InvitationModel>> getInvitations() async {
     final response = await http.get(

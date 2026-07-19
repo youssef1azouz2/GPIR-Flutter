@@ -6,7 +6,7 @@ import 'auth_service.dart';
 
 class LeaveTeamService {
   static const String baseUrl =
-      "https://graduationbackend-production-ec83.up.railway.app";
+      "https://graduation-project-backend-production-f2b2.up.railway.app";
 
   static Future<bool> leaveTeam({
     String? newLeaderId,

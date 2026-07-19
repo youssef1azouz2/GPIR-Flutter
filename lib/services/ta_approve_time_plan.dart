@@ -5,7 +5,7 @@ class ApproveTaTimePlanService {
   static Future<bool> approve(String planId) async {
     final response = await http.put(
       Uri.parse(
-        'https://graduationbackend-production-ec83.up.railway.app/api/timeplans/approve-ta/$planId',
+        'https://graduation-project-backend-production-f2b2.up.railway.app/api/timeplans/approve-ta/$planId',
       ),
       headers: {
         'Authorization': 'Bearer ${AuthService.token}',

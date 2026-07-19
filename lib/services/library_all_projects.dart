@@ -6,7 +6,7 @@ import 'auth_service.dart';
 
 class LibraryAllProjectsService {
   static const String baseUrl =
-      "https://graduationbackend-production-ec83.up.railway.app";
+      "https://graduation-project-backend-production-f2b2.up.railway.app";
 
   static Future<List<dynamic>> getProjects() async {
     final response = await http.get(

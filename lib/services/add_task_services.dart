@@ -12,7 +12,7 @@ class AddTaskService {
   }) async {
     final response = await http.put(
       Uri.parse(
-        'https://graduationbackend-production-ec83.up.railway.app/api/timeplans/add-task/$planId',
+        'https://graduation-project-backend-production-f2b2.up.railway.app/api/timeplans/add-task/$planId',
       ),
       headers: {
         'Content-Type': 'application/json',

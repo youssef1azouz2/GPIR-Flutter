@@ -6,7 +6,7 @@ import '../../services/auth_service.dart';
 
 class JoinStudentService {
   static const String baseUrl =
-      'https://graduationbackend-production-ec83.up.railway.app/api/students/looking-for-team';
+      'https://graduation-project-backend-production-f2b2.up.railway.app/api/students/looking-for-team';
 
   static Future<void> joinAsStudent({
     required String specialization,

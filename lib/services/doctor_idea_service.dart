@@ -5,7 +5,7 @@ import 'package:http/http.dart' as http;
 import 'auth_service.dart';
 
 class DoctorMyIdeasService {
-  static const String baseUrl = "https://graduationbackend-production-ec83.up.railway.app";
+  static const String baseUrl = "https://graduation-project-backend-production-f2b2.up.railway.app";
 
   static Future<List<dynamic>> getMyIdeas() async {
     try {

@@ -7,7 +7,7 @@ import 'auth_service.dart';
 class TimePlanService {
 
   static const String url =
-      'https://graduationbackend-production-ec83.up.railway.app/api/timeplan/add';
+      'https://graduation-project-backend-production-f2b2.up.railway.app/api/timeplan/add';
 
   static Future<void> createTimePlan({
     required String projectId,

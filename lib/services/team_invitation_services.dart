@@ -6,7 +6,7 @@ import 'auth_service.dart';
 
 class TeamInvitationService {
   static const String url =
-      'https://graduationbackend-production-ec83.up.railway.app/api/students/send-invitation';
+      'https://graduation-project-backend-production-f2b2.up.railway.app/api/students/send-invitation';
 
   static Future<void> sendInvitation(
       String studentId,
